@@ -13,8 +13,8 @@
 4. **Happy Coding!**
 5. Run "grunt" before your commit/ use "grunt watch" during development for instant build after save
 
-Starting the server:
-1. Run "node server/server.js"
+Starting the server:  
+1. Run "node server/server.js"  
 2. Navigate to http://localhost:3000
 
 About package managers:  
