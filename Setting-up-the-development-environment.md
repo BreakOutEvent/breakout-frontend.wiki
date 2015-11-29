@@ -4,10 +4,8 @@
   - Install Git (https://git-scm.com/download/) 
     - (On Windows)Use the option: Use Git from windows command prompt (Needed for bower)
   - Install Node (https://nodejs.org/en/download/)
-  - Install Ruby (http://rubyinstaller.org/downloads/) (Needed for Sass)
 2. Clone the repository to your local machine
 3. Run following commands on your root repository folder.
-   - "gem install sass" (Installs the sass compiler)
    - "npm install" (installs all npm dependencies)   
    - "bower install" (installs all bower dependencies)
 4. **Happy Coding!**
