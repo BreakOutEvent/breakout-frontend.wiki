@@ -9,7 +9,7 @@
 3. Run following commands on your root repository folder.
    - "gem install sass" (Installs the sass compiler)
    - "npm install" (installs all npm dependencies)   
-   - "bower intall" (installs all bower dependencies)
+   - "bower install" (installs all bower dependencies)
 4. **Happy Coding!**
 
 About package managers
