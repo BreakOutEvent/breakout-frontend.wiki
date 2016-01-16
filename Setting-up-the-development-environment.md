@@ -13,7 +13,7 @@
    - If throws an sass error, try "npm rebuild node-sass"
 
 Starting the server:  
-1. Run "node server/server.js"  
+1. Run "node server.js"  
 2. Navigate to http://localhost:3000
 
 About package managers:  
