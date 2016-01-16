@@ -7,7 +7,7 @@
 2. Clone the repository to your local machine
 3. Run following commands on your root repository folder.
    - "npm install" (installs all npm dependencies)
-   - "bower install" (installs all bower dependencies if it fails, try "npm install -g bower")
+   - "npm install grunt-cli -g" (installs the grunt cli)
 4. **Happy Coding!**
 5. Run "grunt" before your commit/ use "grunt watch" during development for instant build after save
    - If throws an sass error, try "npm rebuild node-sass"
