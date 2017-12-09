@@ -19,10 +19,12 @@
 3. Navigate to http://localhost:3000.
 
 ## Connect to backend
-Set these environment variables:
-* REACT_CLIENT_ID=client_app
-* REACT_CLIENT_SECRET=123456789
-* REACT_BASEURL=localhost:8082
+1. Set these environment variables:
+* `REACT_CLIENT_ID=client_app`
+* `REACT_CLIENT_SECRET=123456789`
+* `REACT_BASEURL=localhost:8082`
+2. Edit the config-xxx.json:
+* Set `api.clientId` and `api.clientSecret` to the corresponding values in the DB-Schema `oauth_client_details`.
 
 ## About package managers 
 npm is used for ther node server and the build process
