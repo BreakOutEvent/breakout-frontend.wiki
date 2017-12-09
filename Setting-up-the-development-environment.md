@@ -8,13 +8,15 @@
 3. Run following commands on your root repository folder.
    - "npm install" (installs all npm dependencies)
    - "npm install grunt-cli -g" (installs the grunt cli)
-4. **Happy Coding!**
-5. Run "grunt" before your commit/ use "grunt watch" during development for instant build after save
+4. Get a config file from another BreakOut frontend developer.
+5. **Happy Coding!**
+6. Run "grunt" before your commit/ use "grunt watch" during development for instant build after save
    - If throws an sass error, try "npm rebuild node-sass"
 
-Starting the server:  
-1. Run "node server.js"  
-2. Navigate to http://localhost:3000
+Running the server:  
+1. Set the environment variable `NODE_ENVIRONMENT` to `ENVNAME` with `config-ENVNAME.json` as config file.
+2. Run "npm start".  
+3. Navigate to http://localhost:3000.
 
 About package managers:  
 npm is used for ther node server and the build process
