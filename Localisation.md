@@ -45,3 +45,15 @@ render()
 ```
 
 Please not that `NAME_OF_HANDLEBARS_FILE` in this case is just an example to any 1st level key in the translations files. There is no need to have any file named in any corresponding way for this to work in React
+
+# Localisation with Contentful
+When using contentful you can pass in the wanted user locale and the returned entries are localised (if available). Here is how to use it:
+
+```js
+function (req, res, next) {
+    ...
+    // Note that the users preferred locale is available as req.contentfulLocale and should be used
+    const data = yield contentful.getFieldsForContentType('privacyPolicy', req.contentfulLocale);
+    ...
+}
+```
