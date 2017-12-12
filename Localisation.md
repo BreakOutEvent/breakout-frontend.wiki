@@ -14,9 +14,34 @@ The files are structured in the following format:
     }
 }
 ```
-
+Note that the `NAME_OF_HANDLEBARS_FILE` is an upper case version of the filename, which is written in camel case (e.g. `nameOfHandlebarsFile.handlebars`)
 
 ## In Handlebars
 In Handlebars those language files can be used with a handlebars helper like the following
 
-In `name_of_handlebars_file.handlebars`
+In `nameOfHandlebarsFile.handlebars`:
+
+```handlebars
+<html>
+...
+<body>
+...
+{{__ 'NAME_OF_KEY'}}
+...
+</body>
+</html>
+```
+
+## In React
+In React the translation can be access via the [i18next](https://www.i18next.com/) framework. An i18next instance should be passed down to your component as a prop. It can then be used like the following
+
+```jsx
+...
+render() 
+    const myLocalisedString = i18next.t('NAME_OF_HANDLEBARS_FILE.NAME_OF_KEY')
+    return <p>{myLocalisedString}</p>;
+}
+...
+```
+
+Please not that `NAME_OF_HANDLEBARS_FILE` in this case is just an example to any 1st level key in the translations files. There is no need to have any file named in any corresponding way for this to work in React
